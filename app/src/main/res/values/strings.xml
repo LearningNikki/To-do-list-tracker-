@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Earn Your Scroll</string>
+    <string name="accessibility_description">Detects when TikTok is opened so Earn Your Scroll can apply your focus lock.</string>
+</resources>
